@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Forge — Free Password Generator</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+    <script type="module" crossorigin src="/assets/index-CPb0-wYB.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DYLC1yKJ.css">
+  </head>
+  <body>
+    <canvas id="hacker-bg" aria-hidden="true"></canvas>
+
+    <main class="app">
+      <section class="card">
+        <header class="card-head">
+          <span class="coin" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+          </span>
+          <h1>Password Forge</h1>
+          <p class="tagline">Ultimate free-use password generator — 100% offline, nothing is stored.</p>
+        </header>
+
+        <div class="output-row">
+          <output id="password" class="password" aria-label="Generated password" title="Click to copy">Click Generate</output>
+          <button id="copy-btn" class="icon-btn" title="Copy to clipboard" aria-label="Copy password">
+            <svg id="copy-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <svg id="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M20 6 9 17l-5-5"/></svg>
+          </button>
+        </div>
+
+        <div class="strength">
+          <div class="strength-bars" id="strength-bars">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <span id="strength-label" class="strength-label">Strength: —</span>
+        </div>
+
+        <div class="control">
+          <div class="control-top">
+            <label for="length">Length</label>
+            <span id="length-value" class="length-value">16</span>
+          </div>
+          <input id="length" type="range" min="4" max="64" value="16" />
+        </div>
+
+        <fieldset class="toggles">
+          <legend class="sr-only">Character options</legend>
+          <label class="toggle"><input type="checkbox" id="opt-upper" checked /><span>Uppercase <b>A–Z</b></span></label>
+          <label class="toggle"><input type="checkbox" id="opt-lower" checked /><span>Lowercase <b>a–z</b></span></label>
+          <label class="toggle"><input type="checkbox" id="opt-nums" checked /><span>Numbers <b>0–9</b></span></label>
+          <label class="toggle"><input type="checkbox" id="opt-syms" checked /><span>Symbols <b>!@#$</b></span></label>
+          <label class="toggle"><input type="checkbox" id="opt-ambig" /><span>No ambiguous <b>O0lI1</b></span></label>
+        </fieldset>
+
+        <button id="generate-btn" class="primary-btn">Generate Password</button>
+
+        <p class="entropy" id="entropy">— bits of entropy</p>
+      </section>
+    </main>
+
+  </body>
+</html>
